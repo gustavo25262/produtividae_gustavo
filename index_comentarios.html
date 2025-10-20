@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Descrição do seu site">
+    <meta name="author" content="Seu Nome">
+    <title>Meu Site — Versão com Comentários</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- IA: Comentário explicativo —
+         Manter as meta tags acima (charset, viewport) garante compatibilidade e responsividade
+    -->
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#servicos">Serviços</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+
+        <!-- IA: Comentário explicativo —
+             A navegação usa links internos (#id) para permitir navegação rápida dentro da mesma página.
+        -->
+    </header>
+
+    <main>
+        <section id="home">
+            <h1>Bem-vindo ao Meu Site</h1>
+            <p>Conteúdo principal aqui.</p>
+            
+            <div class="musicas-container">
+                <div class="musica-card">
+                    <img src="https://via.placeholder.com/200" alt="Capa do álbum" class="musica-cover">
+                    <div class="musica-info">
+                        <h3 class="musica-titulo">Nome da Música</h3>
+                        <p class="musica-artista">Nome do Artista</p>
+                    </div>
+                    <button class="play-button">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M8 5v14l11-7z"/>
+                        </svg>
+                    </button>
+                </div>
+
+                <div class="musica-card">
+                    <img src="https://via.placeholder.com/200" alt="Capa do álbum" class="musica-cover">
+                    <div class="musica-info">
+                        <h3 class="musica-titulo">Outra Música</h3>
+                        <p class="musica-artista">Outro Artista</p>
+                    </div>
+                    <button class="play-button">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M8 5v14l11-7z"/>
+                        </svg>
+                    </button>
+                </div>
+
+                <div class="musica-card">
+                    <img src="https://via.placeholder.com/200" alt="Capa do álbum" class="musica-cover">
+                    <div class="musica-info">
+                        <h3 class="musica-titulo">Terceira Música</h3>
+                        <p class="musica-artista">Artista Popular</p>
+                    </div>
+                    <button class="play-button">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M8 5v14l11-7z"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section id="sobre">
+            <h2>Sobre</h2>
+            <p>Informações sobre o site ou empresa.</p>
+        </section>
+
+        <section id="servicos">
+            <h2>Serviços</h2>
+            <p>Descrição dos serviços oferecidos.</p>
+        </section>
+
+        <section id="contato">
+            <h2>Contato</h2>
+            <form>
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" name="nome" required>
+                
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+                
+                <label for="mensagem">Mensagem:</label>
+                <textarea id="mensagem" name="mensagem" required></textarea>
+                
+                <button type="submit">Enviar</button>
+            </form>
+
+            <!-- IA: Comentário explicativo —
+                 O formulário aqui é um exemplo; para envio real, conecte um endpoint via fetch() ou um backend.
+            -->
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Meu Site. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
